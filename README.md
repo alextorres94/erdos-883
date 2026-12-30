@@ -16,7 +16,7 @@ Three lemmas, proved in [WRITEUP.md](WRITEUP.md) §3, cut the search:
 
 Together they cut the $\binom{n}{f(n)+1}$ candidate sets down to a small family
 $\mathcal F_n$. For example, at $n=36$ the family has 59 sets instead of $6\times10^8$, and
-at $n=100$ it has $4.6\times10^5$ instead of $2.6\times10^{26}$. Every set in
+at $n=100$ it has $4.6\times10^5$ instead of $1.4\times10^{26}$. Every set in
 $\mathcal F_n$ contains a cycle of every required length.
 
 | file | content |

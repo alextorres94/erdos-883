@@ -31,12 +31,13 @@ core-hours with that method.
 > $3\le\ell\le\lfloor n/3\rfloor+1$, the graph $G(A)$ contains a cycle of length
 > $\ell$.
 
-This extends the verified range from $n\le36$ to $n\le127$. The whole run takes a few CPU
-hours, most of it at $n\ge115$. A mathematical reduction, proved in §3, replaces the
+This extends the verified range from $n\le36$ to $n\le127$. The whole run takes about 4.5
+CPU hours, nine tenths of it at $n\ge120$. A mathematical reduction, proved in §3, replaces the
 $\binom{n}{f(n)+1}$ sets with a much smaller family $\mathcal F_n$. At $n=36$ that family
 has 59 sets instead of $6.0\times10^8$, and at $n=48$ it has 169 sets instead of
 $1.1\times10^{12}$. At $n=100$ it has $4.6\times10^5$ sets, against
-$\binom{100}{68}\approx 2.6\times10^{26}$.
+$\binom{100}{68}\approx 1.4\times10^{26}$. The largest family is $|\mathcal F_n|=27{,}455{,}656$,
+for $n=125,126,127$.
 
 ## 3. The reduction
 
@@ -126,15 +127,38 @@ size $n-f(n)-1$, built in a linear extension of $\prec$. The enumeration enforce
 * the down-set property;
 * the canonical order of Lemma 3, incrementally;
 * the implications of Lemma 2;
-* an early form of local maximality, tested against the superset $[n]\setminus O$ of the
-  final $A$, which is valid because the condition is monotone.
+* an early form of local maximality, tested against $[n]\setminus O$ for the current
+  partial $O$, a superset of the final $A$. This is valid because the condition is
+  monotone.
 
 At each leaf it applies the full local-maximality test. For every surviving $A$ and every
 odd $\ell\in[3,\lfloor n/3\rfloor+1]$, it runs an exhaustive depth-first search for an
 $\ell$-cycle. The search is complete: each start vertex excludes the earlier ones. In the
 whole range the search **always found the cycle** (FAILS=0).
 
-Table 1 gives $|\mathcal F_n|$ for selected $n$; `results/` has every $n$.
+Table 1 gives $|\mathcal F_n|$ for selected $n$; `results/table.tsv` has every $n$.
+The times are wall-clock seconds, with three or four runs sharing a 4-core machine.
+
+**Table 1.**
+
+| n | f(n) | odd ℓ up to | sets of size f(n)+1 | \|F_n\| | cycle searches | seconds |
+|---|---|---|---|---|---|---|
+| 36 | 24 | 13 | 6.0·10^8 | 59 | 354 | 0.0 |
+| 48 | 32 | 17 | 1.1·10^12 | 169 | 1,352 | 0.0 |
+| 60 | 40 | 21 | 2.0·10^15 | 1,360 | 13,600 | 0.0 |
+| 72 | 48 | 25 | 3.9·10^18 | 6,037 | 72,444 | 0.2 |
+| 84 | 56 | 29 | 7.5·10^21 | 13,683 | 191,562 | 0.3 |
+| 96 | 64 | 33 | 1.5·10^25 | 373,148 | 5,970,368 | 13.4 |
+| 100 | 67 | 33 | 1.4·10^26 | 457,843 | 7,325,488 | 14.4 |
+| 110 | 73 | 37 | 1.3·10^29 | 923,802 | 16,628,436 | 42.2 |
+| 115 | 76 | 39 | 3.9·10^30 | 1,389,645 | 26,403,255 | 63.9 |
+| 120 | 80 | 41 | 5.7·10^31 | 11,271,377 | 225,427,540 | 703.2 |
+| 123 | 82 | 41 | 3.8·10^32 | 21,733,836 | 434,676,720 | 1853.8 |
+| 124 | 83 | 41 | 5.6·10^32 | 26,119,018 | 522,380,360 | 2801.2 |
+| 125 | 83 | 41 | 1.7·10^33 | 27,455,656 | 549,113,120 | 2917.7 |
+| 126 | 84 | 43 | 2.5·10^33 | 27,455,656 | 576,568,776 | 2587.9 |
+| 127 | 84 | 43 | 7.6·10^33 | 27,455,656 | 576,568,776 | 1889.9 |
+
 
 ## 5. Checks
 
@@ -184,9 +208,13 @@ proof.
 ## Reproduction
 
 ```
-gcc -O2 -march=native -o verify883 code/verify883.c
-./verify883 100          # prints |F_n|, the number of cycle searches and FAILS
-python3 code/indep.py 25 26 ... 66
+gcc -O2 -march=native -o code/verify883 code/verify883.c
+code/verify883 100                  # prints |F_n|, the number of cycle searches and FAILS
+code/run_range.sh 25 127            # one log line per n (results/log_verify883_*.txt)
+code/compare_brute.sh               # results/compare_brute.txt
+python3 code/indep.py 25 26 27      # ... up to 66; results/log_indep_py.txt
+gcc -O2 -o code/indepc code/indep.c && code/indepc 72   # results/log_indep_c.txt
+python3 code/make_table.py          # rebuilds results/table.tsv from the logs
 ```
 
 [ErSa97] P. Erdős, G. N. Sárközy, *On cycles in the coprime graph of integers*,
