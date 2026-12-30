@@ -1,0 +1,86 @@
+n=25 f=16 |A|=17 k<=9 forcedbig=1 pruned=0 filtered=0 cases=14 cyclechecks=56 dfsnodes=355 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok  time=.020205038
+n=26 f=17 |A|=18 k<=9 forcedbig=1 pruned=0 filtered=0 cases=18 cyclechecks=72 dfsnodes=459 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok  time=.020947649
+n=27 f=18 |A|=19 k<=10 forcedbig=1 pruned=0 filtered=0 cases=20 cyclechecks=80 dfsnodes=484 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok  time=.019912197
+n=28 f=19 |A|=20 k<=10 forcedbig=1 pruned=0 filtered=0 cases=20 cyclechecks=80 dfsnodes=484 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok  time=.015375402
+n=29 f=19 |A|=20 k<=10 forcedbig=1 pruned=0 filtered=0 cases=20 cyclechecks=80 dfsnodes=484 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok  time=.019915039
+n=30 f=20 |A|=21 k<=11 forcedbig=1 pruned=0 filtered=0 cases=20 cyclechecks=100 dfsnodes=725 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok  time=.011680375
+n=31 f=20 |A|=21 k<=11 forcedbig=1 pruned=0 filtered=0 cases=20 cyclechecks=100 dfsnodes=725 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok  time=.024253257
+n=32 f=21 |A|=22 k<=11 forcedbig=1 pruned=0 filtered=0 cases=20 cyclechecks=100 dfsnodes=726 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok  time=.015569801
+n=33 f=22 |A|=23 k<=12 forcedbig=1 pruned=0 filtered=0 cases=35 cyclechecks=175 dfsnodes=1242 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok  time=.021483423
+n=34 f=23 |A|=24 k<=12 forcedbig=1 pruned=0 filtered=0 cases=45 cyclechecks=225 dfsnodes=1601 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok  time=.019527430
+n=35 f=23 |A|=24 k<=12 forcedbig=1 pruned=0 filtered=0 cases=59 cyclechecks=295 dfsnodes=2094 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok  time=.023513495
+n=36 f=24 |A|=25 k<=13 forcedbig=1 pruned=0 filtered=0 cases=59 cyclechecks=354 dfsnodes=2932 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok  time=.023820113
+n=37 f=24 |A|=25 k<=13 forcedbig=1 pruned=0 filtered=0 cases=59 cyclechecks=354 dfsnodes=2932 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok  time=.015650436
+n=38 f=25 |A|=26 k<=13 forcedbig=1 pruned=0 filtered=0 cases=69 cyclechecks=414 dfsnodes=3425 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok  time=.015685276
+n=39 f=26 |A|=27 k<=14 forcedbig=1 pruned=0 filtered=0 cases=99 cyclechecks=594 dfsnodes=4807 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok  time=.016059552
+n=40 f=27 |A|=28 k<=14 forcedbig=1 pruned=0 filtered=0 cases=99 cyclechecks=594 dfsnodes=4807 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok  time=.012858287
+n=41 f=27 |A|=28 k<=14 forcedbig=1 pruned=0 filtered=0 cases=99 cyclechecks=594 dfsnodes=4807 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok  time=.012089482
+n=42 f=28 |A|=29 k<=15 forcedbig=1 pruned=0 filtered=0 cases=99 cyclechecks=693 dfsnodes=6402 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok  time=.007599984
+n=43 f=28 |A|=29 k<=15 forcedbig=1 pruned=0 filtered=0 cases=99 cyclechecks=693 dfsnodes=6402 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok  time=.007519183
+n=44 f=29 |A|=30 k<=15 forcedbig=1 pruned=0 filtered=0 cases=138 cyclechecks=966 dfsnodes=8931 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok  time=.006966863
+n=45 f=30 |A|=31 k<=16 forcedbig=1 pruned=0 filtered=0 cases=139 cyclechecks=973 dfsnodes=8911 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok  time=.008068121
+n=46 f=31 |A|=32 k<=16 forcedbig=1 pruned=0 filtered=0 cases=169 cyclechecks=1183 dfsnodes=10813 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok  time=.007154447
+n=47 f=31 |A|=32 k<=16 forcedbig=1 pruned=0 filtered=0 cases=169 cyclechecks=1183 dfsnodes=10813 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok  time=.008536608
+n=48 f=32 |A|=33 k<=17 forcedbig=1 pruned=0 filtered=0 cases=169 cyclechecks=1352 dfsnodes=13908 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok  time=.008660369
+n=49 f=32 |A|=33 k<=17 forcedbig=1 pruned=0 filtered=0 cases=246 cyclechecks=1968 dfsnodes=20062 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok  time=.010054071
+n=50 f=33 |A|=34 k<=17 forcedbig=1 pruned=0 filtered=0 cases=246 cyclechecks=1968 dfsnodes=20065 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok  time=.010167573
+n=51 f=34 |A|=35 k<=18 forcedbig=1 pruned=0 filtered=0 cases=366 cyclechecks=2928 dfsnodes=29615 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok  time=.011284042
+n=52 f=35 |A|=36 k<=18 forcedbig=1 pruned=0 filtered=0 cases=366 cyclechecks=2928 dfsnodes=29631 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok  time=.012303093
+n=53 f=35 |A|=36 k<=18 forcedbig=1 pruned=0 filtered=0 cases=366 cyclechecks=2928 dfsnodes=29631 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok  time=.012466516
+n=54 f=36 |A|=37 k<=19 forcedbig=1 pruned=0 filtered=0 cases=366 cyclechecks=3294 dfsnodes=37124 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok  time=.012811916
+n=55 f=36 |A|=37 k<=19 forcedbig=1 pruned=4 filtered=0 cases=730 cyclechecks=6570 dfsnodes=73621 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok  time=.020104683
+n=56 f=37 |A|=38 k<=19 forcedbig=1 pruned=4 filtered=0 cases=730 cyclechecks=6570 dfsnodes=73640 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok  time=.019703721
+n=57 f=38 |A|=39 k<=20 forcedbig=1 pruned=24 filtered=0 cases=1085 cyclechecks=9765 dfsnodes=108428 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok  time=.027125312
+n=58 f=39 |A|=40 k<=20 forcedbig=1 pruned=28 filtered=0 cases=1360 cyclechecks=12240 dfsnodes=135874 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok  time=.032615127
+n=59 f=39 |A|=40 k<=20 forcedbig=1 pruned=28 filtered=0 cases=1360 cyclechecks=12240 dfsnodes=135874 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok  time=.034218398
+n=60 f=40 |A|=41 k<=21 forcedbig=1 pruned=28 filtered=0 cases=1360 cyclechecks=13600 dfsnodes=166372 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok  time=.035456020
+n=61 f=40 |A|=41 k<=21 forcedbig=1 pruned=28 filtered=0 cases=1360 cyclechecks=13600 dfsnodes=166372 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok  time=.036032778
+n=62 f=41 |A|=42 k<=21 forcedbig=1 pruned=28 filtered=0 cases=1643 cyclechecks=16430 dfsnodes=200791 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok  time=.044113881
+n=63 f=42 |A|=43 k<=22 forcedbig=1 pruned=28 filtered=0 cases=1777 cyclechecks=17770 dfsnodes=216017 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok  time=.047582747
+n=64 f=43 |A|=44 k<=22 forcedbig=1 pruned=4 filtered=0 cases=1728 cyclechecks=17280 dfsnodes=210133 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok  time=.048010003
+n=65 f=43 |A|=44 k<=22 forcedbig=1 pruned=19 filtered=0 cases=1685 cyclechecks=16850 dfsnodes=203299 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok  time=.048412118
+n=66 f=44 |A|=45 k<=23 forcedbig=1 pruned=28 filtered=0 cases=2658 cyclechecks=29238 dfsnodes=384438 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok  time=.073536361
+n=67 f=44 |A|=45 k<=23 forcedbig=1 pruned=28 filtered=0 cases=2658 cyclechecks=29238 dfsnodes=384438 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok  time=.073660558
+n=68 f=45 |A|=46 k<=23 forcedbig=1 pruned=40 filtered=0 cases=3891 cyclechecks=42801 dfsnodes=562338 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok  time=.106874538
+n=69 f=46 |A|=47 k<=24 forcedbig=1 pruned=182 filtered=0 cases=6037 cyclechecks=66407 dfsnodes=868226 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok  time=.165049349
+n=70 f=47 |A|=48 k<=24 forcedbig=1 pruned=182 filtered=0 cases=6037 cyclechecks=66407 dfsnodes=868226 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok  time=.167417651
+n=71 f=47 |A|=48 k<=24 forcedbig=1 pruned=182 filtered=0 cases=6037 cyclechecks=66407 dfsnodes=868226 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok  time=.170092775
+n=72 f=48 |A|=49 k<=25 forcedbig=1 pruned=182 filtered=0 cases=6037 cyclechecks=72444 dfsnodes=1026445 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok  time=.178603681
+n=73 f=48 |A|=49 k<=25 forcedbig=1 pruned=182 filtered=0 cases=6037 cyclechecks=72444 dfsnodes=1026445 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok  time=.182048427
+n=74 f=49 |A|=50 k<=25 forcedbig=1 pruned=187 filtered=0 cases=7582 cyclechecks=90984 dfsnodes=1286789 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok  time=.237331291
+n=75 f=50 |A|=51 k<=26 forcedbig=1 pruned=187 filtered=0 cases=8225 cyclechecks=98700 dfsnodes=1390746 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok  time=.258784077
+n=76 f=51 |A|=52 k<=26 forcedbig=1 pruned=195 filtered=0 cases=8225 cyclechecks=98700 dfsnodes=1390826 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok  time=.227683305
+n=77 f=51 |A|=52 k<=26 forcedbig=1 pruned=670 filtered=0 cases=13203 cyclechecks=158436 dfsnodes=2224668 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok  time=.262048663
+n=78 f=52 |A|=53 k<=27 forcedbig=1 pruned=670 filtered=0 cases=13203 cyclechecks=171639 dfsnodes=2592958 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok  time=.281040021
+n=79 f=52 |A|=53 k<=27 forcedbig=1 pruned=670 filtered=0 cases=13203 cyclechecks=171639 dfsnodes=2592958 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok  time=.285820888
+n=80 f=53 |A|=54 k<=27 forcedbig=1 pruned=670 filtered=0 cases=13203 cyclechecks=171639 dfsnodes=2592943 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok  time=.287663699
+n=81 f=54 |A|=55 k<=28 forcedbig=1 pruned=670 filtered=0 cases=10787 cyclechecks=140231 dfsnodes=2112285 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok  time=.253006961
+n=82 f=55 |A|=56 k<=28 forcedbig=1 pruned=675 filtered=0 cases=13683 cyclechecks=177879 dfsnodes=2678581 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok  time=.321912420
+n=83 f=55 |A|=56 k<=28 forcedbig=1 pruned=675 filtered=0 cases=13683 cyclechecks=177879 dfsnodes=2678581 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok  time=.314462952
+n=84 f=56 |A|=57 k<=29 forcedbig=1 pruned=675 filtered=0 cases=13683 cyclechecks=191562 dfsnodes=3086424 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok 29:ok  time=.266467163
+n=85 f=56 |A|=57 k<=29 forcedbig=1 pruned=2824 filtered=0 cases=34177 cyclechecks=478478 dfsnodes=7771553 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok 29:ok  time=.670772865
+n=86 f=57 |A|=58 k<=29 forcedbig=1 pruned=2830 filtered=0 cases=42024 cyclechecks=588336 dfsnodes=9543145 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok 29:ok  time=1.061411958
+n=87 f=58 |A|=59 k<=30 forcedbig=1 pruned=7702 filtered=0 cases=68208 cyclechecks=954912 dfsnodes=15315304 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok 29:ok  time=1.322708508
+n=88 f=59 |A|=60 k<=30 forcedbig=1 pruned=7702 filtered=0 cases=68209 cyclechecks=954926 dfsnodes=15315552 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok 29:ok  time=1.422581269
+n=89 f=59 |A|=60 k<=30 forcedbig=1 pruned=7702 filtered=0 cases=68209 cyclechecks=954926 dfsnodes=15315552 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok 29:ok  time=3.039081423
+n=90 f=60 |A|=61 k<=31 forcedbig=1 pruned=7702 filtered=0 cases=68209 cyclechecks=1023135 dfsnodes=17513501 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok 29:ok 31:ok  time=1.789710149
+n=91 f=60 |A|=61 k<=31 forcedbig=1 pruned=17196 filtered=0 cases=116699 cyclechecks=1750485 dfsnodes=29934335 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok 29:ok 31:ok  time=2.698330399
+n=92 f=61 |A|=62 k<=31 forcedbig=1 pruned=18205 filtered=0 cases=116706 cyclechecks=1750590 dfsnodes=29946057 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok 29:ok 31:ok  time=3.102379499
+n=93 f=62 |A|=63 k<=32 forcedbig=1 pruned=41367 filtered=0 cases=188278 cyclechecks=2824170 dfsnodes=48151681 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok 29:ok 31:ok  time=6.453939260
+n=94 f=63 |A|=64 k<=32 forcedbig=1 pruned=43813 filtered=0 cases=234552 cyclechecks=3518280 dfsnodes=59967976 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok 29:ok 31:ok  time=8.061893718
+n=95 f=63 |A|=64 k<=32 forcedbig=1 pruned=83812 filtered=0 cases=373148 cyclechecks=5597220 dfsnodes=95359556 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok 29:ok 31:ok  time=9.682621895
+n=96 f=64 |A|=65 k<=33 forcedbig=1 pruned=83812 filtered=0 cases=373148 cyclechecks=5970368 dfsnodes=108060383 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok 29:ok 31:ok 33:ok  time=13.443390385
+n=97 f=64 |A|=65 k<=33 forcedbig=1 pruned=83812 filtered=0 cases=373148 cyclechecks=5970368 dfsnodes=108060383 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok 29:ok 31:ok 33:ok  time=17.072040428
+n=98 f=65 |A|=66 k<=33 forcedbig=1 pruned=83812 filtered=0 cases=373155 cyclechecks=5970480 dfsnodes=108066082 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok 29:ok 31:ok 33:ok  time=11.534625055
+n=99 f=66 |A|=67 k<=34 forcedbig=1 pruned=83879 filtered=0 cases=457843 cyclechecks=7325488 dfsnodes=132308839 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok 29:ok 31:ok 33:ok  time=14.701384218
+n=100 f=67 |A|=68 k<=34 forcedbig=1 pruned=83879 filtered=0 cases=457843 cyclechecks=7325488 dfsnodes=132308794 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok 29:ok 31:ok 33:ok  time=14.390637775
+n=101 f=67 |A|=68 k<=34 forcedbig=1 pruned=83879 filtered=0 cases=457843 cyclechecks=7325488 dfsnodes=132308794 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok 29:ok 31:ok 33:ok  time=15.182303488
+n=102 f=68 |A|=69 k<=35 forcedbig=1 pruned=131918 filtered=0 cases=751584 cyclechecks=12776928 dfsnodes=244665011 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok 29:ok 31:ok 33:ok 35:ok  time=26.394607571
+n=103 f=68 |A|=69 k<=35 forcedbig=1 pruned=131918 filtered=0 cases=751584 cyclechecks=12776928 dfsnodes=244665011 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok 29:ok 31:ok 33:ok 35:ok  time=27.545996645
+n=104 f=69 |A|=70 k<=35 forcedbig=1 pruned=131918 filtered=0 cases=751713 cyclechecks=12779121 dfsnodes=244709176 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok 29:ok 31:ok 33:ok 35:ok  time=27.735004196
+n=105 f=70 |A|=71 k<=36 forcedbig=1 pruned=131918 filtered=0 cases=754078 cyclechecks=12819326 dfsnodes=245139430 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok 29:ok 31:ok 33:ok 35:ok  time=27.342265128
+n=106 f=71 |A|=72 k<=36 forcedbig=1 pruned=135540 filtered=0 cases=923802 cyclechecks=15704634 dfsnodes=300277742 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok 29:ok 31:ok 33:ok 35:ok  time=34.822876246
+n=107 f=71 |A|=72 k<=36 forcedbig=1 pruned=135540 filtered=0 cases=923802 cyclechecks=15704634 dfsnodes=300277742 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok 29:ok 31:ok 33:ok 35:ok  time=38.306124217
+n=108 f=72 |A|=73 k<=37 forcedbig=1 pruned=135540 filtered=0 cases=923802 cyclechecks=16628436 dfsnodes=336059686 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok 29:ok 31:ok 33:ok 35:ok 37:ok  time=40.586060495
+n=109 f=72 |A|=73 k<=37 forcedbig=1 pruned=135540 filtered=0 cases=923802 cyclechecks=16628436 dfsnodes=336059686 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok 29:ok 31:ok 33:ok 35:ok 37:ok  time=43.678393501
+n=110 f=73 |A|=74 k<=37 forcedbig=1 pruned=135540 filtered=0 cases=923802 cyclechecks=16628436 dfsnodes=336029464 FAILS=0 failk: 3:ok 5:ok 7:ok 9:ok 11:ok 13:ok 15:ok 17:ok 19:ok 21:ok 23:ok 25:ok 27:ok 29:ok 31:ok 33:ok 35:ok 37:ok  time=42.195911524

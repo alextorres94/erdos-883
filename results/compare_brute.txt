@@ -1,0 +1,10 @@
+n=12 all three agree  failk: 3:ok 5:ok 7:FAIL 9:FAIL
+n=13 all three agree  failk: 3:ok 5:ok 7:FAIL 9:FAIL
+n=14 all three agree  failk: 3:ok 5:ok 7:FAIL 9:FAIL
+n=15 all three agree  failk: 3:ok 5:ok 7:ok 9:FAIL
+n=16 all three agree  failk: 3:ok 5:ok 7:ok 9:FAIL
+n=17 all three agree  failk: 3:ok 5:ok 7:ok 9:FAIL
+n=18 all three agree  failk: 3:ok 5:ok 7:ok 9:FAIL 11:FAIL
+n=19 all three agree  failk: 3:ok 5:ok 7:ok 9:FAIL 11:FAIL
+n=20 all three agree  failk: 3:ok 5:ok 7:ok 9:FAIL 11:FAIL
+n=21 all three agree  failk: 3:ok 5:ok 7:ok 9:ok 11:FAIL
