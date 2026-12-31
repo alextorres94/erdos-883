@@ -136,6 +136,37 @@ odd $\ell\in[3,\lfloor n/3\rfloor+1]$, it runs an exhaustive depth-first search 
 $\ell$-cycle. The search is complete: each start vertex excludes the earlier ones. In the
 whole range the search **always found the cycle** (FAILS=0).
 
+**Exact definition of $\mathcal F_n$, for comparing counts.** Lemma 3 allows any fixed
+lexicographic convention, and $|\mathcal F_n|$ depends on which one is chosen; the FAILS
+result does not. The convention used for every count reported here (Table 1,
+`results/table.tsv`) is the following. For $n\ge25$, $\mathcal F_n$ is the set of
+$A\subseteq[n]$ with $|A|=f(n)+1$ such that:
+
+1. $A$ is an up-set for $\prec$: if $w\in A$, $\mathrm{rad}(w)\mid\mathrm{rad}(v)$, and
+   either $\mathrm{rad}(w)\ne\mathrm{rad}(v)$ or $w<v$, then $v\in A$;
+2. there are no $w\in A$ and $v\notin A$ with $\varphi(v)>\varphi(w)$ and
+   $N(v)\cap(A\setminus\{w\})\subseteq N(w)$. Here $\varphi$ is compared
+   lexicographically as $(\mathrm{tier},\omega(\mathrm{rad}\,a),g(a))$, as in §3;
+3. it satisfies the canonical order below.
+
+For condition 3, group the primes $P>\sqrt n$ by $k=\lfloor n/P\rfloor$; this includes the
+primes $>n/2$, with $k=1$. Let $P_1<\dots<P_m$ be one group. Give each $P_i$ the 0/1 word
+$b_i=(b_i(u))_u$ with $b_i(u)=1$ if and only if $P_iu\notin A$. The positions
+$u=1,\dots,k$ are ordered by $(\omega(u),u)$ increasing, and the first position is the most
+significant. Condition 3 requires $b_1\ge b_2\ge\dots\ge b_m$ lexicographically, in every
+group.
+
+Conditions 1–3 are all that is needed. The other properties used to prune the search
+follow from 1 and 2: $1\notin A$, no prime $>n/2$ in $A$, and the prime rule. With a
+different convention for condition 3, for example another order of the positions $u$ or of
+the primes, $|\mathcal F_n|$ changes. For $n\le24$, the counts in `results/table.tsv` are
+those of `v883.c`: up-sets for $\prec$ that are canonical in its own sense (the
+pattern of $P$ read as a binary number with bit $u-1$ for position $u$, non-increasing in
+$P$). That family has no local-maximality condition.
+
+`code/spec_count.py` counts $\mathcal F_n$ straight from conditions 1–3, with no pruning. For
+$n=25,\dots,36,40,44,48$ it gives exactly the counts in `results/table.tsv`.
+
 Table 1 gives $|\mathcal F_n|$ for selected $n$; `results/table.tsv` has every $n$.
 The times are wall-clock seconds, with three or four runs sharing a 4-core machine.
 

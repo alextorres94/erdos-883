@@ -25,6 +25,7 @@ $\mathcal F_n$ contains a cycle of every required length.
 | `code/verify883.c` | main verifier, used for $25\le n\le127$ |
 | `code/v883.c` | weaker reduction (Lemmas 1 and 3 only), used for $6\le n\le 24$; also a full brute-force mode |
 | `code/indep.py`, `code/indep.c` | independent re-implementations (opposite enumeration order, own cycle search) |
+| `code/spec_count.py` | counts $\mathcal F_n$ straight from its definition (WRITEUP §4), for comparing counts |
 | `code/compare_brute.sh` | reduced searches against full brute force, $12\le n\le 21$ |
 | `results/table.tsv` | per-$n$ family size, number of cycle searches, FAILS (always 0), time |
 | `results/log_*.txt` | raw logs |
