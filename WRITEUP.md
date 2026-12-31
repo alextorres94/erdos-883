@@ -54,7 +54,8 @@ $A\setminus\{w\}$, so they lie in $N(w)$. Also $w\notin Z$, because $w\notin A'$
 Replacing $v$ by $w$ therefore gives an $\ell$-cycle in $G(A)$. $\square$
 
 The hypothesis holds in particular when $\mathrm{rad}(w)\mid\mathrm{rad}(v)$, because then
-$N(v)\subseteq N(w)$. We use the order $w\prec v$, meaning
+$N(v)\setminus\{w\}\subseteq N(w)$. Removing $w$ matters only for $w=1$, since $1\in N(v)$ but
+$1\notin N(1)$. For $w>1$, $w$ shares a prime with $v$, so $w\notin N(v)$. We use the order $w\prec v$, meaning
 $\mathrm{rad}(w)\mid\mathrm{rad}(v)$ and either $\mathrm{rad}(w)\ne\mathrm{rad}(v)$ or $w<v$.
 
 **Potential.** Call a prime $p$ *tier 0* if $p>n/6$, and call every other integer,
@@ -92,9 +93,10 @@ For 1: if $1\in A^*$, then 3 applied with $w=1$ puts every $v$ with
 $\varphi(v)>\varphi(1)$ into $A^*$. That is every tier-1 integer in $[2,n]$, so
 $|A^*|>f(n)+1$, a contradiction.
 
-For 2: if $w\prec v$, then $N(v)\subseteq N(w)$. If $v$ is prime, then $w=1$, which 1
-excludes. Otherwise $v$ is tier 1. If $\mathrm{rad}(w)\ne\mathrm{rad}(v)$, then
-$\omega(w)<\omega(v)$. If the radicals are equal, both elements lie in the same block or
+For 2: if $w\prec v$, then $N(v)\setminus\{w\}\subseteq N(w)$, so the hypothesis of
+Lemma 1 holds. If $v$ is prime, then $w=1$, which 1 excludes. Otherwise $v$ is tier 1. If
+$w$ is tier 0, then $\varphi(v)>\varphi(w)$ already by tier. Otherwise both are tier 1. If
+$\mathrm{rad}(w)\ne\mathrm{rad}(v)$, then $\omega(w)<\omega(v)$. If the radicals are equal, both elements lie in the same block or
 both lie outside the blocks, so $g(w)<g(v)$. In every case $\varphi(v)>\varphi(w)$, and 3
 applies. $\square$
 
@@ -235,6 +237,16 @@ $\ell\approx n/3$, is untouched. Lemmas 1–3, however, are uniform in $n$. They
 counterexample, if one exists, can be taken to be an up-set in the radical order that is
 locally maximal for exchanges. That is a strong structural restriction, and it may help a
 proof.
+
+Claims of a proof for all $n$ already exist: Della Pietra (July 2026); Jentges, Zenodo,
+doi:10.5281/zenodo.23482077; and the Lean proof linked in Formal Conjectures pull request #9158.
+None of them has been refereed. The finite check here is independent of all three: for
+$n\le127$ it confirms the statement without relying on any of them.
+
+*Revision, 31 Dec 2026 (after the review of row 3g3fpc).* §3: $N(v)\subseteq N(w)$ is now
+stated as $N(v)\setminus\{w\}\subseteq N(w)$, which is needed for $w=1$; the up-set proof
+now treats a tier-0 $w$ explicitly. §6: added the paragraph on the existing all-$n$ claims.
+No result or count changed.
 
 ## Reproduction
 
