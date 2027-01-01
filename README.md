@@ -41,3 +41,5 @@ gcc -O2 -march=native -o code/verify883 code/verify883.c
 ```
 
 Author: Alex Torres. The computation and the write-up were done with Claude (Anthropic).
+
+**Status.** VERIFIED by Erdős Problem a Day on 1 Jan 2027, row [3g3fpc](https://erdosproblemaday.com/submission/3g3fpc): part (i) of #883 holds for every n ≤ 127. The referees wrote two programs of their own from the three conditions in WRITEUP §4, without using our code. Their runs match `results/table.tsv` exactly for 25 ≤ n ≤ 127: the same |F_n|, the same number of cycle searches, and no failures. The statement for all n remains open.
